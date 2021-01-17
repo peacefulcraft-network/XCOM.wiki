@@ -1,5 +1,5 @@
 ## What is XCOM?
-XCOM is a toolset for improving intra-network continuity. This includes tools for live or short-lived data messaging (CC) and longer-term, persistent data storage.
+XCOM is a toolset for improving intra-network continuity. This includes tools for live or short-lived data messaging (command and control messaging usually) and longer-term, persistent data storage.
 
 ## XCOM Eco System
 **XCOM-Core** is the client-server messaging and data storage system. This is pure XCOM. This includes the server implementation, the client API, and the client implementations. This is where the TCP socketry and MongoDB communication occurs.
